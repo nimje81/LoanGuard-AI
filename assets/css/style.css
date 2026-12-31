@@ -1,0 +1,581 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #191521;
+    --blue: #302437;
+    --slate: #59404F;
+    --steel: #806477;
+    --rose: #C47783;
+    --red: #A85D70;
+    --burgundy: #70404F;
+    --white: #F8F0ED;
+    --muted: #C7B6BF;
+
+    --champagne: #D8BD91;
+    --blush: #E5BDAF;
+}
+
+
+html, body, [class*="css"] {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 85% 5%, #43597C55, transparent 35%),
+        radial-gradient(ellipse at 5% 85%, #742D3633, transparent 35%),
+        linear-gradient(135deg, #10172E, #131B36 55%, #172541);
+    color: var(--white);
+}
+
+/* Main content */
+.block-container {
+    max-width: 1450px;
+    padding: 3rem 3rem 4rem;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    font-family: 'Outfit', sans-serif !important;
+    color: var(--white) !important;
+    letter-spacing: -0.7px;
+}
+
+h1 {
+    font-size: 3.1rem !important;
+    font-weight: 700 !important;
+}
+
+h2 {
+    font-size: 2rem !important;
+    font-weight: 600 !important;
+}
+
+h3 {
+    font-size: 1.35rem !important;
+    font-weight: 600 !important;
+}
+
+p, li, label, .stMarkdown {
+    color: #D5DCEC;
+}
+
+/* Streamlit header */
+[data-testid="stHeader"] {
+    background: rgba(19, 27, 54, 0.85);
+}
+
+[data-testid="stToolbar"] {
+    right: 1rem;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #111A34, #143559);
+    border-right: 1px solid #5B6F9044;
+}
+
+[data-testid="stSidebar"] * {
+    font-family: 'DM Sans', sans-serif;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: white !important;
+}
+
+/* Navigation links */
+[data-testid="stSidebar"] a {
+    border-radius: 10px;
+    transition: 0.25s ease;
+}
+
+[data-testid="stSidebar"] a:hover {
+    background: #43597C66;
+}
+
+/* Cards */
+.lg-card {
+    background: linear-gradient(145deg, #243654CC, #192844CC);
+    border: 1px solid #5B6F9055;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 12px 0;
+    box-shadow: 0 12px 35px #00000025;
+    transition: all 0.3s ease;
+}
+
+.lg-card:hover {
+    transform: translateY(-4px);
+    border-color: #DB838488;
+    box-shadow: 0 18px 40px #00000040;
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(90deg, #DB8384, #F7C6C1, #FFFFFF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Small section labels */
+.eyebrow {
+    color: var(--rose);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button {
+    background: linear-gradient(100deg, #B1555A, #DB8384);
+    color: white !important;
+    border: none;
+    border-radius: 12px;
+    padding: 0.65rem 1.5rem;
+    font-weight: 700;
+    transition: all 0.25s ease;
+    box-shadow: 0 5px 18px #B1555A33;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 9px 25px #DB838455;
+    border: none;
+}
+
+/* Premium Portfolio Metrics */
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg,
+        #302437,
+        #191521
+    );
+    border: 1px solid #806477;
+    padding: 22px;
+    border-radius: 17px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.20);
+    transition: all 0.3s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: #D8BD91;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(196, 119, 131, 0.18);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #C7B6BF !important;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+}
+
+[data-testid="stMetricValue"] {
+    color: #D8BD91 !important;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+[data-testid="stMetricDelta"] {
+    color: #E5BDAF !important;
+}
+
+/* Input fields */
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"],
+.stTextArea textarea {
+    background-color: #1B2A47 !important;
+    color: white !important;
+    border-radius: 10px !important;
+    border-color: #5B6F9066 !important;
+}
+
+/* Expanders */
+.streamlit-expanderHeader {
+    background: #243654;
+    border-radius: 12px;
+}
+
+[data-testid="stExpander"] {
+    background: #1B2A47AA;
+    border: 1px solid #5B6F9055;
+    border-radius: 14px;
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+    background: #243654;
+    border-radius: 14px;
+    border: 1px solid #5B6F9066;
+}
+
+/* Dividers */
+hr {
+    border-color: #5B6F9055 !important;
+}
+
+/* Tables */
+[data-testid="stDataFrame"] {
+    border: 1px solid #5B6F9055;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+/* Footer */
+footer {
+    visibility: hidden;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* ===== MIDNIGHT PLUM THEME ===== */
+
+.stApp {
+    background:
+        radial-gradient(ellipse at 85% 5%, #59404F66, transparent 38%),
+        radial-gradient(ellipse at 5% 90%, #70404F44, transparent 35%),
+        linear-gradient(135deg, #191521, #211927, #302437);
+    color: #F8F0ED;
+}
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #191521, #302437, #402B3B);
+    border-right: 1px solid #C4778344;
+}
+
+.lg-card,
+[data-testid="stMetric"] {
+    background: linear-gradient(145deg, #382A3B, #251D2C);
+    border: 1px solid #80647766;
+}
+
+[data-testid="stMetricValue"] {
+    color: #E5BDAF;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+    background: linear-gradient(100deg, #A85D70, #D58B91);
+    color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] a:hover {
+    background: #80647766;
+}
+
+[data-testid="stExpander"] {
+    background: #302437;
+    border-color: #80647766;
+}
+
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"],
+.stTextArea textarea {
+    background-color: #302437 !important;
+    border-color: #806477 !important;
+    color: #F8F0ED !important;
+}
+
+/* ===== NEW PREMIUM TYPOGRAPHY ===== */
+
+html, body, [class*="css"] {
+    font-family: 'Manrope', sans-serif !important;
+}
+
+h1, h2, h3, h4,
+[data-testid="stMetricValue"] {
+    font-family: 'Space Grotesk', sans-serif !important;
+    letter-spacing: -1.5px;
+}
+
+h1 {
+    font-size: 3.4rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -2.5px !important;
+}
+
+h2 {
+    font-size: 2.2rem !important;
+    font-weight: 600 !important;
+}
+
+h3 {
+    font-weight: 600 !important;
+}
+
+p, li, label, input, button {
+    font-family: 'Manrope', sans-serif !important;
+}
+
+.eyebrow {
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+/* Luxury Editorial Typography */
+
+html, body, [class*="css"] {
+    font-family: 'Outfit', sans-serif !important;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-weight: 600 !important;
+}
+
+p, label, li, input, button {
+    font-family: 'Outfit', sans-serif !important;
+}
+/* Premium Metric Typography */
+
+[data-testid="stMetricValue"] {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: 38px !important;
+    font-weight: 600 !important;
+    color: #D99BA7 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 1px;
+    color: #C7B6BF !important;
+}
+/* Luxury Section Headings */
+
+h2 {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: 38px !important;
+    font-weight: 600 !important;
+    color: #FFF5F1 !important;
+    letter-spacing: -0.5px;
+}
+
+h3 {
+    font-family: 'Cormorant Garamond', serif !important;
+    font-size: 29px !important;
+    font-weight: 600 !important;
+    color: #D99BA7 !important;
+}
+/* Luxury Rose Gold Buttons */
+
+.stButton > button {
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    background: linear-gradient(135deg, #C47783, #A85D70) !important;
+    color: #FFFFFF !important;
+    border: 1px solid #D99BA7 !important;
+    border-radius: 12px !important;
+    padding: 12px 22px !important;
+    transition: all 0.3s ease !important;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, #D99BA7, #C47783) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px #C4778340;
+}
+/* Luxury Sidebar Styling */
+
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #191521 0%,
+        #302437 100%
+    ) !important;
+}
+
+[data-testid="stSidebar"] * {
+    font-family: 'Outfit', sans-serif !important;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    font-family: 'Cormorant Garamond', serif !important;
+    color: #FFF5F1 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: #D0C1C7 !important;
+    font-size: 14px;
+}   
+/* Luxury Input Fields */
+
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div[data-baseweb="select"],
+.stTextArea textarea {
+    font-family: 'Outfit', sans-serif !important;
+    background-color: #302437 !important;
+    color: #FFF5F1 !important;
+    border: 1px solid #806477 !important;
+    border-radius: 10px !important;
+}
+
+.stTextInput input:focus,
+.stNumberInput input:focus,
+.stTextArea textarea:focus {
+    border-color: #D99BA7 !important;
+    box-shadow: 0 0 0 2px #D99BA733 !important;
+}
+/* Luxury Glass Cards */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: linear-gradient(
+        145deg,
+        rgba(48, 36, 55, 0.85),
+        rgba(33, 25, 37, 0.95)
+    ) !important;
+    border: 1px solid rgba(217, 155, 167, 0.22) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18) !important;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    border-color: rgba(217, 155, 167, 0.55) !important;
+    box-shadow: 0 12px 32px rgba(196, 119, 131, 0.12) !important;
+    transition: all 0.3s ease;
+}   
+/* Rose Gold Luxury Accents */
+
+.hero-highlight {
+    color: #D99BA7 !important;
+    text-shadow: 0 0 22px rgba(217, 155, 167, 0.20);
+}
+
+.eyebrow {
+    color: #D8BD91 !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 3px !important;
+    text-transform: uppercase;
+}
+
+.stCaption {
+    color: #C7B6BF !important;
+    font-family: 'Outfit', sans-serif !important;
+}
+/* Premium Hover Animation */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease !important;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(196, 119, 131, 0.16) !important;
+    border-color: #D99BA7 !important;
+}
+
+
+/* Streamlit sidebar expand button */
+button[data-testid="stExpandSidebarButton"] {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #59404F !important;
+    border: 1px solid #D8BD91 !important;
+    border-radius: 8px !important;
+    color: #D8BD91 !important;
+    min-width: 36px !important;
+    min-height: 36px !important;
+}
+
+button[data-testid="stExpandSidebarButton"] {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #59404F !important;
+    border: 1px solid #D8BD91 !important;
+    border-radius: 8px !important;
+    color: #D8BD91 !important;
+
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+    min-height: 42px !important;
+    padding: 8px !important;
+}
+
+button[data-testid="stExpandSidebarButton"] svg {
+    color: #efece7 !important;
+    stroke: #efedea !important;
+    opacity: 1 !important;
+}
+
+
+/* AI Prediction Page Labels */
+
+[data-testid="stWidgetLabel"] p {
+    color: #D8BD91 !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 500 !important;
+}
+
+[data-testid="stMarkdownContainer"] h1 {
+    color: #DB8384 !important;
+    font-family: 'Cormorant Garamond', serif !important;
+}
+
+[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3 {
+    color: #DB8384 !important;
+    font-family: 'Cormorant Garamond', serif !important;
+}
+
+
+/* Streamlit Top Header */
+[data-testid="stHeader"] {
+    background-color: #191521 !important;
+}
+
+/* Header toolbar */
+[data-testid="stToolbar"] {
+    background-color: #191521 !important;
+}
+
+/* Deploy button */
+[data-testid="stAppDeployButton"] {
+    color: #D8BD91 !important;
+}
+
+/* Customer Information Expander */
+[data-testid="stExpander"] {
+    background-color: #302437 !important;
+    border: 1px solid #59404F !important;
+    border-radius: 14px !important;
+}
+
+[data-testid="stExpander"] summary {
+    background-color: #302437 !important;
+    color: #D8BD91 !important;
+    font-family: 'Outfit', sans-serif !important;
+}
+
+[data-testid="stExpander"] summary p {
+    color: #D8BD91 !important;
+}
+
+[data-testid="stExpander"] div[data-testid="stExpanderDetails"] {
+    background-color: #302437 !important;
+}
